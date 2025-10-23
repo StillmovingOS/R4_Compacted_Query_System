@@ -1,0 +1,2 @@
+# R4_Compacted_Query_System
+StillmovingOSの核となる、AIをパートナーとするための情動駆動型問いの圧縮コードと共同創造プロトコル。
